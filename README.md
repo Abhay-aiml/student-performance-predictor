@@ -1,5 +1,9 @@
 # 🎓 AI-Based Student Performance Predictor
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://student-performance-predictor-abhay.streamlit.app/)
+
+🔗 **Live Demo:** [student-performance-predictor-abhay.streamlit.app](https://student-performance-predictor-abhay.streamlit.app/)
+
 An end-to-end Machine Learning web application that predicts a student's final academic grade (**G3**), assesses whether they are **at academic risk**, and highlights the top factors influencing student performance through an interactive Streamlit dashboard.
 
 ## 🚀 Features
@@ -54,3 +58,6 @@ student-performance-predictor/
 ├── student_risk_pipeline.pkl
 ├── .gitignore
 └── README.md
+
+
+
